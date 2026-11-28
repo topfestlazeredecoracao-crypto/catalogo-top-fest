@@ -149,14 +149,14 @@
   }
  ],
  "configuracoes": {
-  "atualizado_em": "2026-11-19T09:11:06.04551+00:00",
+  "atualizado_em": "2026-11-26T21:01:41.941844+00:00",
   "id": 1,
   "indicacao_ativa": true,
   "indicacao_chacara_credito_pct": 0,
   "indicacao_chacara_desconto_pct": 0,
   "indicacao_credito_pct": 10,
   "indicacao_desconto_pct": 5,
-  "indicacao_validade_meses": 6,
+  "indicacao_validade_meses": 12,
   "mostrar_precos": false,
   "nome": "Chácara Top Fest",
   "slogan": "Lazer, eventos e decorações",
@@ -403,14 +403,14 @@
    "ativo": true,
    "categoria_id": 18,
    "codigo": 343,
-   "descricao": "2 buquês de 24 rosas em cada",
+   "descricao": "",
    "id": "p9d51b63b9e",
    "imagem": "reserva/fotos/produtos/mwh68auk-4rrttk.webp",
    "kit_itens": [],
    "nome": "Buquê de 24 rosas na cor branca",
    "ordem": 2,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 10
   },
   {
    "ativo": true,
@@ -832,14 +832,14 @@
    "ativo": true,
    "categoria_id": 18,
    "codigo": 413,
-   "descricao": "Tem 24 rosas na cor marfim",
+   "descricao": "",
    "id": "p9d3adae073",
    "imagem": "reserva/fotos/produtos/mwl7rclx-9r0gwp.webp",
    "kit_itens": [],
    "nome": "Buquê de 24 rosas na cor marfim",
    "ordem": 4,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 5
   },
   {
    "ativo": true,
@@ -2549,14 +2549,14 @@
    "ativo": true,
    "categoria_id": 18,
    "codigo": 414,
-   "descricao": "2 buquês",
+   "descricao": "",
    "id": "pfd2c96c31d",
    "imagem": "reserva/fotos/produtos/mwl7u9m9-3hd88y.webp",
    "kit_itens": [],
    "nome": "Buquê com 5 rosas brancas",
    "ordem": 12,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 2
   },
   {
    "ativo": true,
@@ -2718,14 +2718,14 @@
    "ativo": true,
    "categoria_id": 18,
    "codigo": 422,
-   "descricao": "2 buquês",
+   "descricao": "",
    "id": "p15e711e5c9",
    "imagem": "reserva/fotos/produtos/mwlgdqpb-17s56x.webp",
    "kit_itens": [],
    "nome": "Buquê de 5 peônias brancas",
    "ordem": 13,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 2
   },
   {
    "ativo": true,
@@ -3518,7 +3518,7 @@
    "nome": "Rosas avulsas na cor branca",
    "ordem": 17,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 4
   },
   {
    "ativo": true,
@@ -4133,19 +4133,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 9,
-   "codigo": 466,
-   "descricao": "",
-   "id": "pfcf11befad",
-   "imagem": "reserva/fotos/produtos/mwtk4ttw-9201yh.webp",
-   "kit_itens": [],
-   "nome": "kit com 2 arcos romanos e 3 cilindros",
-   "ordem": 22,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 18,
    "codigo": 424,
    "descricao": "",
@@ -4257,6 +4244,19 @@
    "imagem": "reserva/fotos/inspiracoes/i22.jpg",
    "kit_itens": [],
    "nome": "Decoração completa 1 arco romano, 1 arco redondo, jogo de mesas treliça, cilindros transparentes",
+   "ordem": 23,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 9,
+   "codigo": 465,
+   "descricao": "",
+   "id": "pb97895034f",
+   "imagem": "reserva/fotos/produtos/mwtk2rmm-qc0rv3.webp",
+   "kit_itens": [],
+   "nome": "Kit com 2 arcos romanos e 3 cilindros",
    "ordem": 23,
    "preco": null,
    "quantidade": 1
@@ -4909,7 +4909,7 @@
    "nome": "Kit com 2 correntes de rosas artificiais na cor branca - 2,25 m cada corrente",
    "ordem": 31,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 2
   },
   {
    "ativo": true,
@@ -5104,20 +5104,7 @@
    "nome": "Kit com 10 folhas artificiais para decoração",
    "ordem": 35,
    "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 2,
-   "codigo": 465,
-   "descricao": "",
-   "id": "pb97895034f",
-   "imagem": "reserva/fotos/produtos/mwtk2rmm-qc0rv3.webp",
-   "kit_itens": [],
-   "nome": "Kit com 2 arcos romanos e 3 cilindros",
-   "ordem": 35,
-   "preco": null,
-   "quantidade": 1
+   "quantidade": 6
   },
   {
    "ativo": true,
@@ -6078,6 +6065,19 @@
    "kit_itens": [],
    "nome": "Topo de bolo Led Feliz Aniversário",
    "ordem": 182,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 14,
+   "codigo": 467,
+   "descricao": "",
+   "id": "p6ebfe51899",
+   "imagem": "reserva/fotos/produtos/mwwfbyjp-9omho7.webp",
+   "kit_itens": [],
+   "nome": "Kit com 3 luminárias marroquinas luxo",
+   "ordem": 183,
    "preco": null,
    "quantidade": 1
   }
