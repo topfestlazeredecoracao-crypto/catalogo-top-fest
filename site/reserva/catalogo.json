@@ -4367,6 +4367,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 9,
+   "codigo": 468,
+   "descricao": "",
+   "id": "p34f74d6c84",
+   "imagem": "reserva/fotos/produtos/mx0xwkoe-2etkbw.webp",
+   "kit_itens": [],
+   "nome": "Kit com 2 arcos romano 2m, 1 arco redondo 1,5m e 3 cilindros",
+   "ordem": 24,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 18,
    "codigo": 421,
    "descricao": "",
