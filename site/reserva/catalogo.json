@@ -2495,6 +2495,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 474,
+   "descricao": "",
+   "id": "p927dda76fd",
+   "imagem": "reserva/fotos/produtos/mx7nj5fe-oy5deo.webp",
+   "kit_itens": [],
+   "nome": "Tapete felpudo 2,00 x 1,50 azul bic",
+   "ordem": 11,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 8,
    "codigo": 99,
    "descricao": "Alturas de cada mesa: 40, 50 e 62 cm.",
@@ -4913,6 +4926,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 13,
+   "codigo": 469,
+   "descricao": "",
+   "id": "p115323551c",
+   "imagem": "reserva/fotos/produtos/mx7nfrsa-qlsv00.webp",
+   "kit_itens": [],
+   "nome": "Kit 2 Castiçais Dourados Centro de Mesa para Casamento e Festa | Suporte para Vela e Arranjos Florais",
+   "ordem": 31,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 18,
    "codigo": 418,
    "descricao": "",
@@ -4975,6 +5001,19 @@
    "ordem": 32,
    "preco": null,
    "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 13,
+   "codigo": 473,
+   "descricao": "",
+   "id": "p510a8fabd7",
+   "imagem": "reserva/fotos/produtos/mx7ncvm9-1to5zs.webp",
+   "kit_itens": [],
+   "nome": "Vaso Polietileno Jardim Luxo 25 cm",
+   "ordem": 32,
+   "preco": null,
+   "quantidade": 2
   },
   {
    "ativo": true,
@@ -5173,6 +5212,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 18,
+   "codigo": 471,
+   "descricao": "",
+   "id": "p6251cbd73b",
+   "imagem": "reserva/fotos/produtos/mx7n21lw-mjvlsu.webp",
+   "kit_itens": [],
+   "nome": "Eucalipto com 5 Ramos Planta Realista",
+   "ordem": 37,
+   "preco": null,
+   "quantidade": 5
+  },
+  {
+   "ativo": true,
    "categoria_id": 12,
    "codigo": 341,
    "descricao": "",
@@ -5196,6 +5248,19 @@
    "ordem": 38,
    "preco": null,
    "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 18,
+   "codigo": 472,
+   "descricao": "",
+   "id": "p4b1d7bac85",
+   "imagem": "reserva/fotos/produtos/mx7n5ks3-8users.webp",
+   "kit_itens": [],
+   "nome": "Folhas Costela De Adão Planta Artificial",
+   "ordem": 38,
+   "preco": null,
+   "quantidade": 50
   },
   {
    "ativo": true,
@@ -6091,6 +6156,19 @@
    "kit_itens": [],
    "nome": "Kit com 3 luminárias marroquinas luxo",
    "ordem": 183,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 14,
+   "codigo": 470,
+   "descricao": "",
+   "id": "pa7e03b74e0",
+   "imagem": "reserva/fotos/produtos/mx7n2ovq-39102w.webp",
+   "kit_itens": [],
+   "nome": "Kit 6 - Mini Velas Luz Led Eletrônica Decorativa Cristal Transparente Luzes de decoração de Festas",
+   "ordem": 184,
    "preco": null,
    "quantidade": 1
   }
