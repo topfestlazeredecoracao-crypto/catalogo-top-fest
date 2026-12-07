@@ -263,7 +263,92 @@
    "descricao": "",
    "id": "i01",
    "imagem": "reserva/fotos/inspiracoes/i01.jpg",
-   "kit_itens": [],
+   "kit_itens": [
+    {
+     "codigo": 109,
+     "nome": "Suporte prateado de aço 3,0 x 3,0 m",
+     "produto_id": "p002",
+     "quantidade": 1
+    },
+    {
+     "codigo": 182,
+     "nome": "Tapete redondo de crochê",
+     "produto_id": "p032",
+     "quantidade": 1
+    },
+    {
+     "codigo": 93,
+     "nome": "Conjunto de 5 mesas douradas reforçadas com tampo branco",
+     "produto_id": "p015",
+     "quantidade": 1
+    },
+    {
+     "codigo": 302,
+     "nome": "Bolo branco com rosas para casamento ou noivado 4 andares",
+     "produto_id": "p87418cc2e3",
+     "quantidade": 1
+    },
+    {
+     "codigo": 134,
+     "nome": "Kit com 2 bandejas douradas com espelho",
+     "produto_id": "p037",
+     "quantidade": 1
+    },
+    {
+     "codigo": 132,
+     "nome": "Boleira de ferro em argolas, pé alto, dourada",
+     "produto_id": "p035",
+     "quantidade": 1
+    },
+    {
+     "codigo": 163,
+     "nome": "Vaso de ferro dourado 26 cm",
+     "produto_id": "p200",
+     "quantidade": 1
+    },
+    {
+     "codigo": 199,
+     "nome": "Rosas avulsas na cor vermelha ( abertas e botões)",
+     "produto_id": "p074",
+     "quantidade": 30
+    },
+    {
+     "codigo": 202,
+     "nome": "Rosas avulsas amarelas envelhecidas",
+     "produto_id": "p077",
+     "quantidade": 9
+    },
+    {
+     "codigo": 200,
+     "nome": "Rosas avulsas na cor branca",
+     "produto_id": "p075",
+     "quantidade": 4
+    },
+    {
+     "codigo": 423,
+     "nome": "Kit com 10 folhas artificiais para decoração",
+     "produto_id": "pfb9d356aaa",
+     "quantidade": 5
+    },
+    {
+     "codigo": 201,
+     "nome": "Kit com 2 Gypsophila (mosquitinho)",
+     "produto_id": "p076",
+     "quantidade": 36
+    },
+    {
+     "codigo": 165,
+     "nome": "Gaiola dourada com espelho e passarinho",
+     "produto_id": "p050",
+     "quantidade": 1
+    },
+    {
+     "codigo": 275,
+     "nome": "Luminária nº 1 -  LED 3D, luz quente, 22 cm",
+     "produto_id": "pd0a73ce8a4",
+     "quantidade": 1
+    }
+   ],
    "nome": "Decoração completa com arco de flores artificiais e naturais",
    "ordem": 1,
    "preco": null,
@@ -332,7 +417,7 @@
    "nome": "Kit: toalha de mesa e cobre-mancha ( nas cores disponíveis no catálogo)",
    "ordem": 1,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 30
   },
   {
    "ativo": true,
@@ -343,6 +428,19 @@
    "imagem": "reserva/fotos/produtos/p058.jpg",
    "kit_itens": [],
    "nome": "Luminária letreiro LED A4 para escrita",
+   "ordem": 1,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 5,
+   "codigo": 481,
+   "descricao": "",
+   "id": "p84a224a3cf",
+   "imagem": "reserva/fotos/produtos/mxbug3my-i3nw72.webp",
+   "kit_itens": [],
+   "nome": "Painel retangular Feliz aniversário dourado  2,2m por 1,5m",
    "ordem": 1,
    "preco": null,
    "quantidade": 1
@@ -363,15 +461,15 @@
   {
    "ativo": true,
    "categoria_id": 15,
-   "codigo": 180,
+   "codigo": 182,
    "descricao": "",
-   "id": "p030",
-   "imagem": "reserva/fotos/produtos/p030.jpg",
+   "id": "p032",
+   "imagem": "reserva/fotos/produtos/p032.jpg",
    "kit_itens": [],
-   "nome": "Tapete felpudo azul royal 1 x 1,4 m",
+   "nome": "Tapete redondo de crochê",
    "ordem": 1,
    "preco": null,
-   "quantidade": 1
+   "quantidade": 2
   },
   {
    "ativo": true,
@@ -557,6 +655,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 5,
+   "codigo": 482,
+   "descricao": "",
+   "id": "pc7b36ca1a7",
+   "imagem": "reserva/fotos/produtos/mxbujh7q-izkqr4.webp",
+   "kit_itens": [],
+   "nome": "Painel Natal Vazado Interativo para Fotos 1,50x2,30m",
+   "ordem": 2,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 55,
    "codigo": 397,
    "descricao": "",
@@ -584,12 +695,12 @@
   {
    "ativo": true,
    "categoria_id": 15,
-   "codigo": 181,
+   "codigo": 180,
    "descricao": "",
-   "id": "p031",
-   "imagem": "reserva/fotos/produtos/p031.jpg",
+   "id": "p030",
+   "imagem": "reserva/fotos/produtos/p030.jpg",
    "kit_itens": [],
-   "nome": "Tapete felpudo cinza 2 x 1,5 m",
+   "nome": "Tapete felpudo azul royal 1 x 1,4 m",
    "ordem": 2,
    "preco": null,
    "quantidade": 1
@@ -655,6 +766,19 @@
    "imagem": "reserva/fotos/produtos/p082.jpg",
    "kit_itens": [],
    "nome": "Capa para arco redondo 1,5m e cilindros - Futebol",
+   "ordem": 3,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 5,
+   "codigo": 61,
+   "descricao": "",
+   "id": "p134",
+   "imagem": "reserva/fotos/produtos/p134.jpg",
+   "kit_itens": [],
+   "nome": "Capa retangular - Natal (presépio)",
    "ordem": 3,
    "preco": null,
    "quantidade": 1
@@ -779,15 +903,15 @@
   {
    "ativo": true,
    "categoria_id": 15,
-   "codigo": 182,
+   "codigo": 181,
    "descricao": "",
-   "id": "p032",
-   "imagem": "reserva/fotos/produtos/p032.jpg",
+   "id": "p031",
+   "imagem": "reserva/fotos/produtos/p031.jpg",
    "kit_itens": [],
-   "nome": "Tapete redondo de crochê",
+   "nome": "Tapete felpudo cinza 2 x 1,5 m",
    "ordem": 3,
    "preco": null,
-   "quantidade": 2
+   "quantidade": 1
   },
   {
    "ativo": true,
@@ -882,6 +1006,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 5,
+   "codigo": 59,
+   "descricao": "",
+   "id": "p132",
+   "imagem": "reserva/fotos/produtos/p132.jpg",
+   "kit_itens": [],
+   "nome": "Capa retangular - Jardim encantado",
+   "ordem": 4,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 16,
    "codigo": 269,
    "descricao": "",
@@ -922,12 +1059,12 @@
   {
    "ativo": true,
    "categoria_id": 56,
-   "codigo": 170,
-   "descricao": "5 peças.",
-   "id": "p068",
-   "imagem": "reserva/fotos/produtos/p068.jpg",
+   "codigo": 484,
+   "descricao": "",
+   "id": "p90b7365071",
+   "imagem": "reserva/fotos/produtos/mxbvjuia-8pl0wo.webp",
    "kit_itens": [],
-   "nome": "Kit display MDF: Tênis",
+   "nome": "Kit display MDF Boteco",
    "ordem": 4,
    "preco": null,
    "quantidade": 1
@@ -1000,12 +1137,12 @@
   {
    "ativo": true,
    "categoria_id": 15,
-   "codigo": 186,
+   "codigo": 474,
    "descricao": "",
-   "id": "p152",
-   "imagem": "reserva/fotos/produtos/p152.jpg",
+   "id": "p927dda76fd",
+   "imagem": "reserva/fotos/produtos/mx7nj5fe-oy5deo.webp",
    "kit_itens": [],
-   "nome": "Tapete - Tema futebol - 2,5 x 1,6 m",
+   "nome": "Tapete felpudo 2,00 x 1,50 azul bic",
    "ordem": 4,
    "preco": null,
    "quantidade": 1
@@ -1116,6 +1253,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 5,
+   "codigo": 60,
+   "descricao": "",
+   "id": "p133",
+   "imagem": "reserva/fotos/produtos/p133.jpg",
+   "kit_itens": [],
+   "nome": "Capa retangular - Vingadores",
+   "ordem": 5,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 17,
    "codigo": 304,
    "descricao": "11 unidades",
@@ -1149,6 +1299,19 @@
    "imagem": "reserva/fotos/inspiracoes/i11.jpg",
    "kit_itens": [],
    "nome": "Decoração completa com 2 arcos romanos, arco janela, jogo de mesas e prateleira para lembrancinhas.",
+   "ordem": 5,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 56,
+   "codigo": 170,
+   "descricao": "5 peças.",
+   "id": "p068",
+   "imagem": "reserva/fotos/produtos/p068.jpg",
+   "kit_itens": [],
+   "nome": "Kit display MDF: Tênis",
    "ordem": 5,
    "preco": null,
    "quantidade": 1
@@ -1221,25 +1384,12 @@
   {
    "ativo": true,
    "categoria_id": 15,
-   "codigo": 185,
+   "codigo": 475,
    "descricao": "",
-   "id": "p151",
-   "imagem": "reserva/fotos/produtos/p151.jpg",
+   "id": "p2cd24f3f79",
+   "imagem": "reserva/fotos/produtos/mxbtrxxd-mv2sxu.webp",
    "kit_itens": [],
-   "nome": "Tapete - Tema gramado 2,5 x 1,6 m",
-   "ordem": 5,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 56,
-   "codigo": 171,
-   "descricao": "14 cm mais base.",
-   "id": "p069",
-   "imagem": "reserva/fotos/produtos/p069.jpg",
-   "kit_itens": [],
-   "nome": "Totem Demon Slayer: Kanao Tsuyuri",
+   "nome": "Tapete felpudo 2 por 1,5m chocolate",
    "ordem": 5,
    "preco": null,
    "quantidade": 1
@@ -1337,13 +1487,13 @@
   },
   {
    "ativo": true,
-   "categoria_id": 15,
-   "codigo": 184,
+   "categoria_id": 5,
+   "codigo": 480,
    "descricao": "",
-   "id": "p034",
-   "imagem": "reserva/fotos/produtos/p034.jpg",
+   "id": "pc5929aaa5a",
+   "imagem": "reserva/fotos/produtos/mxbub2za-fl3oam.webp",
    "kit_itens": [],
-   "nome": "Carpete pink 2 x 2 m",
+   "nome": "Capas para cilindros tronco de árvores",
    "ordem": 6,
    "preco": null,
    "quantidade": 1
@@ -1370,19 +1520,6 @@
    "imagem": "reserva/fotos/inspiracoes/i03.jpg",
    "kit_itens": [],
    "nome": "Decoração completa com 1 arco romano e jogo de mesas",
-   "ordem": 6,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 56,
-   "codigo": 443,
-   "descricao": "",
-   "id": "p12c816b414",
-   "imagem": "reserva/fotos/produtos/mwprjx39-1s2wpf.webp",
-   "kit_itens": [],
-   "nome": "Display Diário de uma princesa",
    "ordem": 6,
    "preco": null,
    "quantidade": 1
@@ -1454,6 +1591,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 477,
+   "descricao": "",
+   "id": "p8b509a035b",
+   "imagem": "reserva/fotos/produtos/mxbtzrh6-nocitl.webp",
+   "kit_itens": [],
+   "nome": "Tapete felpudo 2 por 1,5m vermelho",
+   "ordem": 6,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 60,
    "codigo": 449,
    "descricao": "Área de lazer completa com casa de 2 quartos (4 beliches e 1 cama de solteiro), sala com sofá-cama de casal, banheiro, cozinha com fogão elétrico e som ambiente. Conta ainda com piscina, gramado, 2 banheiros externos, barracão ventilado com mesas e cadeiras, área gourmet completa (churrasqueira, iglu, fogão, geladeira e bebedouro) e Wi-Fi.",
@@ -1461,6 +1611,19 @@
    "imagem": "reserva/fotos/produtos/mwrxmboz-7exdb4.webp",
    "kit_itens": [],
    "nome": "Terça-feira - diária completa",
+   "ordem": 6,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 56,
+   "codigo": 171,
+   "descricao": "14 cm mais base.",
+   "id": "p069",
+   "imagem": "reserva/fotos/produtos/p069.jpg",
+   "kit_itens": [],
+   "nome": "Totem Demon Slayer: Kanao Tsuyuri",
    "ordem": 6,
    "preco": null,
    "quantidade": 1
@@ -1506,6 +1669,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 5,
+   "codigo": 58,
+   "descricao": "",
+   "id": "p128",
+   "imagem": "reserva/fotos/produtos/p128.jpg",
+   "kit_itens": [],
+   "nome": "Capa cilindros: azul, vermelho e amarelo",
+   "ordem": 7,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 6,
    "codigo": 70,
    "descricao": "",
@@ -1539,19 +1715,6 @@
    "imagem": "reserva/fotos/produtos/p189.jpg",
    "kit_itens": [],
    "nome": "Capa para arco romano - Listrada verde menta",
-   "ordem": 7,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 15,
-   "codigo": 188,
-   "descricao": "",
-   "id": "p203",
-   "imagem": "reserva/fotos/produtos/p203.jpg",
-   "kit_itens": [],
-   "nome": "Carpete preto 2 x 2 m",
    "ordem": 7,
    "preco": null,
    "quantidade": 1
@@ -1597,6 +1760,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 56,
+   "codigo": 485,
+   "descricao": "",
+   "id": "p0e97974139",
+   "imagem": "reserva/fotos/produtos/mxbvkihc-xiseu3.webp",
+   "kit_itens": [],
+   "nome": "Kit display MDF Natal",
+   "ordem": 7,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 10,
    "codigo": 277,
    "descricao": "",
@@ -1630,6 +1806,19 @@
    "imagem": "reserva/fotos/produtos/mwrxmw7u-o75ijd.webp",
    "kit_itens": [],
    "nome": "Quarta - feira - diária completa",
+   "ordem": 7,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 15,
+   "codigo": 478,
+   "descricao": "",
+   "id": "p4cb575105d",
+   "imagem": "reserva/fotos/produtos/mxbu30a6-qqzx7e.webp",
+   "kit_itens": [],
+   "nome": "Tapete felpudo 2 por 1,5m branco",
    "ordem": 7,
    "preco": null,
    "quantidade": 1
@@ -1753,19 +1942,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 15,
-   "codigo": 189,
-   "descricao": "",
-   "id": "p204",
-   "imagem": "reserva/fotos/produtos/p204.jpg",
-   "kit_itens": [],
-   "nome": "Carpete verde 2 x 2 m",
-   "ordem": 8,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 17,
    "codigo": 305,
    "descricao": "10 unidades",
@@ -1847,6 +2023,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 56,
+   "codigo": 486,
+   "descricao": "",
+   "id": "pe3fc704b5b",
+   "imagem": "reserva/fotos/produtos/mxbvl3ku-4wr3xj.webp",
+   "kit_itens": [],
+   "nome": "Kit display MDF Ano Novo",
+   "ordem": 8,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 10,
    "codigo": 278,
    "descricao": "",
@@ -1880,6 +2069,19 @@
    "imagem": "reserva/fotos/produtos/mwrxni1l-ijfq2z.webp",
    "kit_itens": [],
    "nome": "Quinta-feira - diária completa",
+   "ordem": 8,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 15,
+   "codigo": 186,
+   "descricao": "",
+   "id": "p152",
+   "imagem": "reserva/fotos/produtos/p152.jpg",
+   "kit_itens": [],
+   "nome": "Tapete - Tema futebol - 2,5 x 1,6 m",
    "ordem": 8,
    "preco": null,
    "quantidade": 1
@@ -2029,6 +2231,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 56,
+   "codigo": 443,
+   "descricao": "",
+   "id": "p12c816b414",
+   "imagem": "reserva/fotos/produtos/mwprjx39-1s2wpf.webp",
+   "kit_itens": [],
+   "nome": "Display Diário de uma princesa desastrada",
+   "ordem": 9,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 10,
    "codigo": 279,
    "descricao": "",
@@ -2036,19 +2251,6 @@
    "imagem": "reserva/fotos/produtos/mvzr2257-nzypl2.webp",
    "kit_itens": [],
    "nome": "Luminária nº 5 -  LED 3D, luz quente, 22 cm",
-   "ordem": 9,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 15,
-   "codigo": 183,
-   "descricao": "",
-   "id": "p033",
-   "imagem": "reserva/fotos/produtos/p033.jpg",
-   "kit_itens": [],
-   "nome": "Napa rosa bebê 2 x 1,4 m",
    "ordem": 9,
    "preco": null,
    "quantidade": 1
@@ -2088,6 +2290,19 @@
    "imagem": "reserva/fotos/produtos/mwry2odd-z500rh.webp",
    "kit_itens": [],
    "nome": "Segunda-feira - Uso exclusivo da área externa",
+   "ordem": 9,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 15,
+   "codigo": 185,
+   "descricao": "",
+   "id": "p151",
+   "imagem": "reserva/fotos/produtos/p151.jpg",
+   "kit_itens": [],
+   "nome": "Tapete - Tema gramado 2,5 x 1,6 m",
    "ordem": 9,
    "preco": null,
    "quantidade": 1
@@ -2185,6 +2400,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 184,
+   "descricao": "",
+   "id": "p034",
+   "imagem": "reserva/fotos/produtos/p034.jpg",
+   "kit_itens": [],
+   "nome": "Carpete pink 2 x 2 m",
+   "ordem": 10,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 17,
    "codigo": 308,
    "descricao": "20 unidades",
@@ -2231,19 +2459,6 @@
    "imagem": "reserva/fotos/produtos/mvzr2jn5-pypnli.webp",
    "kit_itens": [],
    "nome": "Luminária nº 6 -  LED 3D, luz quente, 22 cm",
-   "ordem": 10,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 15,
-   "codigo": 187,
-   "descricao": "Napa de 2 x 1,4 m.",
-   "id": "p202",
-   "imagem": "reserva/fotos/produtos/p202.jpg",
-   "kit_itens": [],
-   "nome": "Napa nude (bege) 2 x 1,4 m",
    "ordem": 10,
    "preco": null,
    "quantidade": 1
@@ -2380,6 +2595,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 188,
+   "descricao": "",
+   "id": "p203",
+   "imagem": "reserva/fotos/produtos/p203.jpg",
+   "kit_itens": [],
+   "nome": "Carpete preto 2 x 2 m",
+   "ordem": 11,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 17,
    "codigo": 309,
    "descricao": "",
@@ -2495,19 +2723,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 15,
-   "codigo": 474,
-   "descricao": "",
-   "id": "p927dda76fd",
-   "imagem": "reserva/fotos/produtos/mx7nj5fe-oy5deo.webp",
-   "kit_itens": [],
-   "nome": "Tapete felpudo 2,00 x 1,50 azul bic",
-   "ordem": 11,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 8,
    "codigo": 99,
    "descricao": "Alturas de cada mesa: 40, 50 e 62 cm.",
@@ -2606,6 +2821,19 @@
    "imagem": "reserva/fotos/produtos/p180.jpg",
    "kit_itens": [],
    "nome": "Capa para arco romano – Verde bandeira",
+   "ordem": 12,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 15,
+   "codigo": 189,
+   "descricao": "",
+   "id": "p204",
+   "imagem": "reserva/fotos/produtos/p204.jpg",
+   "kit_itens": [],
+   "nome": "Carpete verde 2 x 2 m",
    "ordem": 12,
    "preco": null,
    "quantidade": 1
@@ -2833,6 +3061,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 183,
+   "descricao": "",
+   "id": "p033",
+   "imagem": "reserva/fotos/produtos/p033.jpg",
+   "kit_itens": [],
+   "nome": "Napa rosa bebê 2 x 1,4 m",
+   "ordem": 13,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 55,
    "codigo": 408,
    "descricao": "",
@@ -3015,6 +3256,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 15,
+   "codigo": 187,
+   "descricao": "Napa de 2 x 1,4 m.",
+   "id": "p202",
+   "imagem": "reserva/fotos/produtos/p202.jpg",
+   "kit_itens": [],
+   "nome": "Napa nude (bege) 2 x 1,4 m",
+   "ordem": 14,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 10,
    "codigo": 284,
    "descricao": "Pode ser colocado em painel ou no chão e precisa ser ligado na tomada.",
@@ -3116,6 +3370,19 @@
    "ordem": 15,
    "preco": null,
    "quantidade": 2
+  },
+  {
+   "ativo": true,
+   "categoria_id": 17,
+   "codigo": 487,
+   "descricao": "",
+   "id": "p99c3f824b5",
+   "imagem": null,
+   "kit_itens": [],
+   "nome": "Cobre-mancha rosa bebê 75 por 75 cm oxford",
+   "ordem": 15,
+   "preco": null,
+   "quantidade": 10
   },
   {
    "ativo": true,
@@ -4438,7 +4705,7 @@
    "id": "p87418cc2e3",
    "imagem": "reserva/fotos/produtos/mwcff7zj-69dsys.webp",
    "kit_itens": [],
-   "nome": "Branco com rosas para casamento ou noivado",
+   "nome": "Bolo branco com rosas para casamento ou noivado 4 andares",
    "ordem": 25,
    "preco": null,
    "quantidade": 1
@@ -4504,6 +4771,19 @@
    "imagem": "reserva/fotos/produtos/p156.jpg",
    "kit_itens": [],
    "nome": "Kit com 3 bandejas de borboleta azul ( grande, média e pequena)",
+   "ordem": 25,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 9,
+   "codigo": 483,
+   "descricao": "",
+   "id": "pcb056d9bba",
+   "imagem": "reserva/fotos/produtos/mxbush5k-t7sgmz.webp",
+   "kit_itens": [],
+   "nome": "Suporte Quadrado 3m x 3m duplo dourado",
    "ordem": 25,
    "preco": null,
    "quantidade": 1
@@ -5056,6 +5336,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 13,
+   "codigo": 479,
+   "descricao": "",
+   "id": "pe6b39aa284",
+   "imagem": "reserva/fotos/produtos/mxbu5dwp-zt6d8j.webp",
+   "kit_itens": [],
+   "nome": "Kit 3 cachepô brancos modernos",
+   "ordem": 33,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 18,
    "codigo": 426,
    "descricao": "",
@@ -5284,6 +5577,19 @@
    "imagem": "reserva/fotos/produtos/p110.jpg",
    "kit_itens": [],
    "nome": "Capa para arco redondo 1,5m - Academia",
+   "ordem": 39,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 18,
+   "codigo": 476,
+   "descricao": "",
+   "id": "pd56968d5aa",
+   "imagem": "reserva/fotos/produtos/mxbtw2as-6av0yx.webp",
+   "kit_itens": [],
+   "nome": "Kit samambaias artificiais",
    "ordem": 39,
    "preco": null,
    "quantidade": 1
@@ -5563,19 +5869,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 5,
-   "codigo": 58,
-   "descricao": "",
-   "id": "p128",
-   "imagem": "reserva/fotos/produtos/p128.jpg",
-   "kit_itens": [],
-   "nome": "Capa cilindros: azul, vermelho e amarelo",
-   "ordem": 58,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 12,
    "codigo": 369,
    "descricao": "",
@@ -5584,19 +5877,6 @@
    "kit_itens": [],
    "nome": "Mini boleira avulsa nude",
    "ordem": 58,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 5,
-   "codigo": 59,
-   "descricao": "",
-   "id": "p132",
-   "imagem": "reserva/fotos/produtos/p132.jpg",
-   "kit_itens": [],
-   "nome": "Capa retangular - Jardim encantado",
-   "ordem": 59,
    "preco": null,
    "quantidade": 1
   },
@@ -5628,19 +5908,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 5,
-   "codigo": 60,
-   "descricao": "",
-   "id": "p133",
-   "imagem": "reserva/fotos/produtos/p133.jpg",
-   "kit_itens": [],
-   "nome": "Capa retangular - Vingadores",
-   "ordem": 60,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 12,
    "codigo": 372,
    "descricao": "",
@@ -5648,19 +5915,6 @@
    "imagem": "reserva/fotos/produtos/mwjbj810-yd4n50.webp",
    "kit_itens": [],
    "nome": "Bandeja redonda nude",
-   "ordem": 61,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
-   "categoria_id": 5,
-   "codigo": 61,
-   "descricao": "",
-   "id": "p134",
-   "imagem": "reserva/fotos/produtos/p134.jpg",
-   "kit_itens": [],
-   "nome": "Capa retangular - Natal (presépio)",
    "ordem": 61,
    "preco": null,
    "quantidade": 1
