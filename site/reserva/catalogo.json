@@ -369,6 +369,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 61,
+   "codigo": 490,
+   "descricao": "Arco com capa à escolha (conforme disponibilidade no site), 4 bandejas, luminária de LED (22 cm) do número escolhido, vaso e buchinho (ou buquê de flores).",
+   "id": "p725e6de697",
+   "imagem": "reserva/fotos/produtos/mxp8di5x-ne2n7k.webp",
+   "kit_itens": [],
+   "nome": "Festa de mesa - Combo I",
+   "ordem": 1,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 12,
    "codigo": 131,
    "descricao": "1 arco decorativo, 1 escadinha para doces e 5 boleiras/bandejas.",
@@ -616,6 +629,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 61,
+   "codigo": 491,
+   "descricao": "Arco com capa à escolha (conforme disponibilidade no site), 4 bandejas, luminária de LED (22 cm) do número escolhido, vaso,  buchinho (ou buquê de flores) e mesa cavalete portátil.",
+   "id": "pf501c01673",
+   "imagem": "reserva/fotos/produtos/mxp8fjy5-n6rcbh.webp",
+   "kit_itens": [],
+   "nome": "Festa de mesa - combo 2",
+   "ordem": 2,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 12,
    "codigo": 134,
    "descricao": "Uma com 20 cm de diâmetro e 22 cm de altura; outra com 23 cm e 24 cm de altura.",
@@ -818,6 +844,19 @@
    "imagem": "reserva/fotos/produtos/mwry89x5-81ow94.webp",
    "kit_itens": [],
    "nome": "Domingo - diária completa",
+   "ordem": 3,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 61,
+   "codigo": 492,
+   "descricao": "Arco com capa à escolha (conforme disponibilidade no site), bandeja de ferro, vasos,  buchinho (ou buquê de flores), mesa cavalete portátil e porta lembrancinhas. Obs: Pode ser no aço dourado, prata ou rose.",
+   "id": "p3cf927fbaf",
+   "imagem": "reserva/fotos/produtos/mxp8owwt-kogit1.webp",
+   "kit_itens": [],
+   "nome": "Festa de mesa - combo 3",
    "ordem": 3,
    "preco": null,
    "quantidade": 1
