@@ -347,7 +347,7 @@ revoke all on public.contrato_modelo from anon;
 grant select, insert, update on public.contrato_modelo to authenticated;
 
 -- ---------- Programa de indicação (18/11/2026) ----------
--- Cada cliente tem um código (ex.: K7M2P) para o link pessoal: topfestdecoracoes.com.br/?ind=K7M2P
+-- Cada cliente tem um código (ex.: K7M2P) para o link pessoal: topfest.com.br/?ind=K7M2P
 -- Quem chega pelo link e aluga ganha um desconto na primeira locação; quando o orçamento dessa
 -- pessoa é aprovado, quem indicou ganha crédito para a próxima festa.
 

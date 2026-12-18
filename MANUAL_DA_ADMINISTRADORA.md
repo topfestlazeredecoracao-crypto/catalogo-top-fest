@@ -8,10 +8,12 @@ Este manual explica, passo a passo, como cuidar do catálogo de decoração da *
 
 | O quê | Endereço |
 |---|---|
-| Site para os clientes | **https://topfestdecoracoes.com.br** |
-| Área da administradora | **https://topfestdecoracoes.com.br/admin/** |
+| Site para os clientes | **https://topfest.com.br** |
+| Área da administradora | **https://topfest.com.br/admin/** |
 
-> O endereço antigo (**catalogo-top-fest.pages.dev**) continua funcionando. Se o domínio novo der algum problema, use o antigo. Ele abre o mesmo site e a mesma área da administradora.
+> O primeiro domínio (**topfestdecoracoes.com.br**) leva sozinho para o **topfest.com.br**, então links antigos enviados aos clientes continuam funcionando enquanto ele estiver pago (até 02/11/2027).
+>
+> O endereço reserva (**catalogo-top-fest.pages.dev**) também continua funcionando. Se o domínio der algum problema, use esse. Ele abre o mesmo site e a mesma área da administradora.
 
 > **Dica para o celular:** abra a área da administradora no navegador, toque nos **três pontinhos** (Android) ou no botão **Compartilhar** (iPhone) e escolha **"Adicionar à tela inicial"**. Vai aparecer um ícone com a logo, como se fosse um aplicativo.
 
@@ -21,7 +23,7 @@ Tudo o que você muda na área da administradora aparece no site **na hora**. N�
 
 ## 2. Entrar e sair
 
-1. Abra **https://topfestdecoracoes.com.br/admin/**
+1. Abra **https://topfest.com.br/admin/**
 2. Digite o **e-mail da Top Fest** e a **sua senha**.
 3. Toque em **Entrar**.
 
@@ -374,7 +376,7 @@ Em **⚙️ Configurações → Contrato** você muda o **título**, o **sinal**
 ### 11.7 Programa de indicação (crédito para quem indica)
 
 **Como funciona, em resumo:**
-1. Cada cliente tem um **link pessoal** do catálogo (ex.: `topfestdecoracoes.com.br/?ind=K7M2P`).
+1. Cada cliente tem um **link pessoal** do catálogo (ex.: `topfest.com.br/?ind=K7M2P`).
 2. Quem abre esse link e pede orçamento chega no seu WhatsApp com a linha **"Indicação: código K7M2P"**. No carrinho, essa pessoa vê que ganha **5% de desconto** na primeira locação.
 3. Quando você marca o orçamento da pessoa indicada como **Aprovado**, quem indicou ganha **10% do valor da festa em crédito** (válido por 6 meses).
 4. Na próxima festa de quem indicou, você usa o crédito como desconto no orçamento.
@@ -469,7 +471,7 @@ Uma inspiração (ou qualquer produto) pode virar um **kit**: você diz quais it
 
 ### 11.11 Página da Chácara (aluguel do espaço)
 
-O site tem uma página só da chácara: **topfestdecoracoes.com.br/chacara/**. No catálogo, ela abre pelo botão **Aluguel da Chácara Top Fest** na coluna de categorias e pela faixa com foto no começo de **Todos** (botão **Conhecer a chácara**).
+O site tem uma página só da chácara: **topfest.com.br/chacara/**. No catálogo, ela abre pelo botão **Aluguel da Chácara Top Fest** na coluna de categorias e pela faixa com foto no começo de **Todos** (botão **Conhecer a chácara**).
 
 **Mudar textos, endereço e fotos:** aba **🏡 Chácara**.
 - **Título** e **Chamada:** aparecem em cima da foto de capa.
