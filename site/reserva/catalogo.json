@@ -447,19 +447,6 @@
   },
   {
    "ativo": true,
-   "categoria_id": 5,
-   "codigo": 481,
-   "descricao": "",
-   "id": "p84a224a3cf",
-   "imagem": "reserva/fotos/produtos/mxbug3my-i3nw72.webp",
-   "kit_itens": [],
-   "nome": "Painel retangular Feliz aniversário dourado  2,2m por 1,5m",
-   "ordem": 1,
-   "preco": null,
-   "quantidade": 1
-  },
-  {
-   "ativo": true,
    "categoria_id": 55,
    "codigo": 396,
    "descricao": "",
@@ -5486,6 +5473,19 @@
    "imagem": "reserva/fotos/produtos/p106.jpg",
    "kit_itens": [],
    "nome": "Capa para arco redondo 1,5m - Palmeiras",
+   "ordem": 35,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 2,
+   "codigo": 493,
+   "descricao": "- 1 arco romano\n- 1 tule branco\n- 1 par de arranjo branco \n- 1 jogo de mesa com tampas onduladas\n- 1 boleira dourada\n- 1 bandeja roda gigante\n- 3 bandejas douradas\n- 3 vasos \n- Flores artificiais para os vasos ( buquês e avulsas)",
+   "id": "pd54fcc21b7",
+   "imagem": "reserva/fotos/produtos/mxqr7ku9-6wcke6.webp",
+   "kit_itens": [],
+   "nome": "Decoração com arco romano e mesas ( pegue e monte - montada pela cliente ) brancas",
    "ordem": 35,
    "preco": null,
    "quantidade": 1
