@@ -5531,6 +5531,19 @@
   },
   {
    "ativo": true,
+   "categoria_id": 2,
+   "codigo": 494,
+   "descricao": "",
+   "id": "p5810b1238a",
+   "imagem": "reserva/fotos/produtos/my4ymdza-znse42.webp",
+   "kit_itens": [],
+   "nome": "Decoração casamento I",
+   "ordem": 36,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
    "categoria_id": 12,
    "codigo": 340,
    "descricao": "",
@@ -5551,6 +5564,19 @@
    "imagem": "reserva/fotos/produtos/p108.jpg",
    "kit_itens": [],
    "nome": "Capa para arco redondo 1,5m - Feliz aniversário",
+   "ordem": 37,
+   "preco": null,
+   "quantidade": 1
+  },
+  {
+   "ativo": true,
+   "categoria_id": 2,
+   "codigo": 495,
+   "descricao": "",
+   "id": "pbdf215cd7c",
+   "imagem": "reserva/fotos/produtos/my4yn9ht-wqlyi5.webp",
+   "kit_itens": [],
+   "nome": "Decoração com 2 arcos romanos e 1 redondo",
    "ordem": 37,
    "preco": null,
    "quantidade": 1
